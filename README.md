@@ -4,13 +4,13 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/">LinkedIn</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="mailto:hassanaliabrar4@gmail.com">Email</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://www.fiverr.com/hassan_4434">Fiverr</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://instagram.com/hassan.secure">Instagram</a>
+<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="btn-linkedin.svg?v=1" alt="LinkedIn" width="23%"></a>
+&nbsp;
+<a href="mailto:hassanaliabrar4@gmail.com"><img src="btn-email.svg?v=1" alt="Email" width="23%"></a>
+&nbsp;
+<a href="https://www.fiverr.com/hassan_4434"><img src="btn-fiverr.svg?v=1" alt="Fiverr" width="23%"></a>
+&nbsp;
+<a href="https://instagram.com/hassan.secure"><img src="btn-instagram.svg?v=1" alt="Instagram" width="23%"></a>
 
 </div>
 
