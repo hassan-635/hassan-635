@@ -1,78 +1,49 @@
 <div align="center">
 
-<!-- Dark/Light mode dynamic banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=1">
-  <img src="banner.svg?v=1" alt="Hassan Ali Abrar - AI Engineer" width="100%">
-</picture>
+<img src="header.svg?v=3" alt="Hassan Ali, Computer Science student and aspiring AI/ML engineer" width="100%">
 
 <br><br>
 
-<!-- Connect Badges -->
-<a href="mailto:hassanaliabrar4@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://instagram.com/hassan.secure"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://www.fiverr.com/hassan_4434"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/">LinkedIn</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="mailto:hassanaliabrar4@gmail.com">Email</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.fiverr.com/hassan_4434">Fiverr</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://instagram.com/hassan.secure">Instagram</a>
 
-<br><br>
-
-<!-- Swinging ID Badge and Skills Side-by-Side -->
-<table align="center" style="border: none; background-color: transparent;">
-  <tr style="border: none; background-color: transparent;">
-    <td align="center" width="40%" style="border: none; background-color: transparent;">
-      <img src="lanyard.svg?v=1" alt="ID Badge" width="340">
-    </td>
-    <td align="center" width="60%" style="border: none; background-color: transparent;">
-      <h2 align="center">⚡ Tech Stack</h2>
-      <div align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-        <img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="AI/ML">
-        <br><br>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-        <br><br>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-        <br><br>
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-      </div>
-    </td>
-  </tr>
-</table>
-
-<br><br>
-
-<br>
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hassan-635&theme=dracula&background=282a36&fire=ff79c6&ring=bd93f9&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=bd93f9&sideLabels=bd93f9&dates=bd93f9&stroke=ff79c6&border_radius=16" width="85%">
-  
-  <br><br>
-  
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hassan-635&layout=compact&theme=dracula&bg_color=282a36&title_color=ff79c6&text_color=ffffff&border_color=bd93f9&border_radius=16&card_width=500" width="85%">
-</div>
-
-<br>
-
-<h2 align="center">🎯 Area of Interests</h2>
-<div align="center">
-  <p align="center" style="font-size: 16px;">
-    <code>🛡️ Cybersecurity</code> &nbsp;
-    <code>🤖 Machine Learning</code> &nbsp;
-    <code>🧠 Deep Learning</code>
-  </p>
 </div>
 
 <br><br>
 
-<!-- Profile Views Counter -->
-<img src="https://komarev.com/ghpvc/?username=hassan-635&color=ff79c6&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views">
+<img src="title-focus.svg?v=3" alt="Focus" width="100%">
+
+Working toward AI/ML engineering, grounded in Python and software engineering, with cybersecurity as a parallel track.
+
+<img src="focus.svg?v=3" alt="Machine Learning, Deep Learning, Cybersecurity" width="100%">
+
+<br><br>
+
+<img src="title-toolkit.svg?v=3" alt="Toolkit" width="100%">
+
+<img src="toolkit.svg?v=3" alt="Python, AI and ML, PostgreSQL, JavaScript, React, Node.js, HTML5, CSS3, Linux, Docker, Git" width="100%">
+
+<br><br>
+
+<img src="title-activity.svg?v=3" alt="GitHub Activity" width="100%">
+
+<br>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=hassan-635&background=0e0f11&border=2a2c30&stroke=2a2c30&ring=c9ccd1&fire=c9ccd1&currStreakNum=e6e7e9&sideNums=e6e7e9&currStreakLabel=c9ccd1&sideLabels=b4b8be&dates=8b8f96&border_radius=10" width="100%" alt="GitHub contribution streak">
+
+<br><br>
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hassan-635&layout=compact&bg_color=0e0f11&title_color=e6e7e9&text_color=b4b8be&border_color=2a2c30&border_radius=10&card_width=500" width="70%" alt="Most used languages on GitHub">
+
+<br><br><br>
+
+<img src="https://komarev.com/ghpvc/?username=hassan-635&color=2a2c30&style=flat-square&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
