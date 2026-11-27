@@ -28,10 +28,10 @@
 
 <sub><b>ARGUS-CUAS</b> &nbsp;·&nbsp; Ongoing</sub>
 
-<img src="project-argus.svg?v=5" alt="ARGUS-CUAS planned system design" width="100%">
+<img src="project-argus.svg?v=8" alt="ARGUS-CUAS planned system design" width="100%">
 
 <sub>PLANNED STACK</sub><br>
-<sub><code>YOLOv8</code>&nbsp; <code>Attention-LSTM</code>&nbsp; <code>ArduPilot SITL</code>&nbsp; <code>MAVLink</code>&nbsp; <code>FAISS</code>&nbsp; <code>Local LLM</code>&nbsp; <code>FastAPI</code>&nbsp; <code>React</code></sub>
+<sub><code>YOLOv8</code>&nbsp; <code>Attention-Augmented LSTM</code>&nbsp; <code>ArduPilot SITL</code>&nbsp; <code>MAVLink</code>&nbsp; <code>FAISS</code>&nbsp; <code>Local LLM</code>&nbsp; <code>FastAPI</code>&nbsp; <code>React</code></sub>
 
 <br><br>
 
