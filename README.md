@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg?v=6" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
+<img src="header.svg?v=7" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
 
 <br><br>
 
@@ -26,14 +26,14 @@
 
 <div align="center">
 
-<sub><b>ARGUS-CUAS</b> &nbsp;·&nbsp; Ongoing · Final Year Project</sub>
+<sub><b>ARGUS-CUAS</b> &nbsp;·&nbsp; Ongoing</sub>
 
 <img src="project-argus.svg?v=5" alt="ARGUS-CUAS planned system design" width="100%">
 
 <sub>PLANNED STACK</sub><br>
 <sub><code>YOLOv8</code>&nbsp; <code>Attention-LSTM</code>&nbsp; <code>ArduPilot SITL</code>&nbsp; <code>MAVLink</code>&nbsp; <code>FAISS</code>&nbsp; <code>Local LLM</code>&nbsp; <code>FastAPI</code>&nbsp; <code>React</code></sub>
 
-<br><br><br>
+<br><br>
 
 <sub><b>Intelligent Inventory &amp; Billing System</b></sub>
 
@@ -47,7 +47,7 @@
 
 <img src="title-toolkit.svg?v=5" alt="Toolkit" width="100%">
 
-<img src="toolkit.svg?v=5" alt="Languages: Python, JavaScript. AI/ML: Machine Learning, Deep Learning. Development: React, Node.js, HTML5, CSS3. Database: PostgreSQL. Tools: Git, Linux, Docker." width="100%">
+<img src="toolkit.svg?v=7" alt="Languages: Python, JavaScript. AI/ML: Machine Learning, Deep Learning. Development: React, Node.js. Database: PostgreSQL, Supabase. Tools: Git, Linux, Docker." width="100%">
 
 <br><br>
 
@@ -62,10 +62,5 @@
 <br><br>
 
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hassan-635&layout=compact&bg_color=0e0f11&title_color=e6e7e9&text_color=b4b8be&border_color=2a2c30&border_radius=10&card_width=500" width="70%" alt="Most used languages on GitHub">
-
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hassan-635&bg_color=0e0f11&color=b4b8be&title_color=e6e7e9&line=8b8f96&point=e6e7e9&area=true&area_color=8b8f96&radius=10" width="100%" alt="GitHub contribution graph">
 
 </div>
