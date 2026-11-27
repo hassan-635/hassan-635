@@ -28,7 +28,7 @@
 
 <sub><b>ARGUS-CUAS</b> &nbsp;·&nbsp; Ongoing</sub>
 
-<img src="project-argus.svg?v=8" alt="ARGUS-CUAS planned system design" width="100%">
+<img src="project-argus.svg?v=8" alt="ARGUS-CUAS simulation-based AI system architecture" width="100%">
 
 <sub>PLANNED STACK</sub><br>
 <sub><code>YOLOv8</code>&nbsp; <code>Attention-Augmented LSTM</code>&nbsp; <code>ArduPilot SITL</code>&nbsp; <code>MAVLink</code>&nbsp; <code>FAISS</code>&nbsp; <code>Local LLM</code>&nbsp; <code>FastAPI</code>&nbsp; <code>React</code></sub>
@@ -39,7 +39,7 @@
 
 <img src="project-inventory.svg?v=5" alt="Inventory and billing system overview" width="100%">
 
-<sub><code>React</code>&nbsp; <code>Node.js</code>&nbsp; <code>Supabase</code>&nbsp; <code>PostgreSQL</code>&nbsp; <code>Groq LLaMA</code></sub>
+<sub><code>React</code>&nbsp; <code>Node.js</code>&nbsp; <code>Supabase</code>&nbsp; <code>Groq LLaMA</code></sub>
 
 </div>
 
