@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="header.svg?v=7" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
+<img src="header.svg?v=9" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
 
 <br><br>
 
@@ -18,7 +18,7 @@
 
 <img src="title-focus.svg?v=5" alt="Focus" width="100%">
 
-<img src="focus.svg?v=5" alt="Machine Learning, Deep Learning, Software Engineering" width="100%">
+<img src="focus.svg?v=9" alt="Machine Learning, Deep Learning, Software Engineering" width="100%">
 
 <br><br>
 
