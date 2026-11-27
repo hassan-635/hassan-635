@@ -1,66 +1,57 @@
 <div align="center">
 
-<img src="header.svg?v=4" alt="Hassan Ali, Computer Science student and aspiring AI/ML engineer. Observe. Think. Build." width="100%">
+<img src="header.svg?v=6" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="btn-linkedin.svg?v=4" alt="LinkedIn" width="23%"></a>
+<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="btn-linkedin.svg?v=5" alt="LinkedIn" width="23%"></a>
 &nbsp;
-<a href="mailto:hassanaliabrar4@gmail.com"><img src="btn-email.svg?v=4" alt="Email" width="23%"></a>
+<a href="mailto:hassanaliabrar4@gmail.com"><img src="btn-email.svg?v=5" alt="Email" width="23%"></a>
 &nbsp;
-<a href="https://www.fiverr.com/hassan_4434"><img src="btn-fiverr.svg?v=4" alt="Fiverr" width="23%"></a>
+<a href="https://www.fiverr.com/hassan_4434"><img src="btn-fiverr.svg?v=5" alt="Fiverr" width="23%"></a>
 &nbsp;
-<a href="https://instagram.com/hassan.secure"><img src="btn-instagram.svg?v=4" alt="Instagram" width="23%"></a>
+<a href="https://instagram.com/hassan.secure"><img src="btn-instagram.svg?v=5" alt="Instagram" width="23%"></a>
 
 </div>
 
 <br><br>
 
-<img src="title-focus.svg?v=4" alt="Focus" width="100%">
+<img src="title-focus.svg?v=5" alt="Focus" width="100%">
 
-Focused on building practical AI/ML solutions, strengthening software engineering fundamentals, and turning ideas into working systems.
-
-<img src="focus.svg?v=4" alt="Machine Learning, Deep Learning, Software Engineering" width="100%">
+<img src="focus.svg?v=5" alt="Machine Learning, Deep Learning, Software Engineering" width="100%">
 
 <br><br>
 
-<img src="title-projects.svg?v=4" alt="Projects" width="100%">
+<img src="title-projects.svg?v=5" alt="Projects" width="100%">
 
-### ARGUS-CUAS &nbsp;<sub>Ongoing · Final Year Project</sub>
+<div align="center">
 
-<img src="project-argus.svg?v=4" alt="ARGUS-CUAS planned system design" width="100%">
+<sub><b>ARGUS-CUAS</b> &nbsp;·&nbsp; Ongoing · Final Year Project</sub>
 
-**AI-Driven Reconnaissance and Guidance System for Counter-Unmanned Aerial Systems.** A simulation-based research project, currently in development, for detecting, monitoring and assessing potential UAS threats from visual, acoustic and telemetry data.
+<img src="project-argus.svg?v=5" alt="ARGUS-CUAS planned system design" width="100%">
 
-<sub><b>Planned stack:</b> YOLOv8 · Attention-Augmented LSTM · ArduPilot SITL · MAVLink · FAISS · Local LLM · FastAPI · React</sub>
+<sub>PLANNED STACK</sub><br>
+<sub><code>YOLOv8</code>&nbsp; <code>Attention-LSTM</code>&nbsp; <code>ArduPilot SITL</code>&nbsp; <code>MAVLink</code>&nbsp; <code>FAISS</code>&nbsp; <code>Local LLM</code>&nbsp; <code>FastAPI</code>&nbsp; <code>React</code></sub>
 
-<!-- ARGUS repo link: repo banne par neeche wali line ko comment se bahar nikalein aur URL lagayein
-[GitHub Repository →](ARGUS_REPO_URL)
--->
+<br><br><br>
 
-<br>
+<sub><b>Intelligent Inventory &amp; Billing System</b></sub>
 
-### Intelligent Inventory &amp; Billing System
+<img src="project-inventory.svg?v=5" alt="Inventory and billing system overview" width="100%">
 
-<img src="project-inventory.svg?v=4" alt="Inventory and billing system overview" width="100%">
+<sub><code>React</code>&nbsp; <code>Node.js</code>&nbsp; <code>Supabase</code>&nbsp; <code>PostgreSQL</code>&nbsp; <code>Groq LLaMA</code></sub>
 
-An AI-powered inventory and billing system for a two-location hardware shop, spanning a web frontend, backend and mobile app.
-
-<sub><b>Stack:</b> React · Node.js · Supabase (PostgreSQL) · Groq LLaMA</sub>
-
-<!-- Inventory repo link: URL lagayein aur line ko comment se bahar nikalein
-[GitHub Repository →](INVENTORY_REPO_URL)
--->
+</div>
 
 <br><br>
 
-<img src="title-toolkit.svg?v=4" alt="Toolkit" width="100%">
+<img src="title-toolkit.svg?v=5" alt="Toolkit" width="100%">
 
-<img src="toolkit.svg?v=4" alt="Languages: Python, JavaScript. AI/ML: Machine Learning, Deep Learning. Development: React, Node.js, HTML5, CSS3. Database: PostgreSQL. Tools: Git, Linux, Docker." width="100%">
+<img src="toolkit.svg?v=5" alt="Languages: Python, JavaScript. AI/ML: Machine Learning, Deep Learning. Development: React, Node.js, HTML5, CSS3. Database: PostgreSQL. Tools: Git, Linux, Docker." width="100%">
 
 <br><br>
 
-<img src="title-activity.svg?v=4" alt="GitHub Activity" width="100%">
+<img src="title-activity.svg?v=5" alt="GitHub Activity" width="100%">
 
 <br>
 
