@@ -3,14 +3,16 @@
 <img src="header.svg?v=10" alt="Hassan Ali. Computer Scientist | Aspiring AI/ML Engineer. Observe. Think. Build." width="100%">
 
 <br><br>
-
-<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="btn-linkedin.svg?v=5" alt="LinkedIn" width="23%"></a>
+<a href="https://hassan.aliabrar.vercel.app" target="_blank">
+  <img src="btn-portfolio.svg?v=5" alt="Portfolio" width="18%">
+</a>
+<a href="https://www.linkedin.com/in/hassan-ali-abrar-3157412a9/"><img src="btn-linkedin.svg?v=5" alt="LinkedIn" width="18%"></a>
 &nbsp;
-<a href="mailto:hassanaliabrar4@gmail.com"><img src="btn-email.svg?v=5" alt="Email" width="23%"></a>
+<a href="mailto:hassanaliabrar4@gmail.com"><img src="btn-email.svg?v=5" alt="Email" width="18%"></a>
 &nbsp;
-<a href="https://www.fiverr.com/hassan_4434"><img src="btn-fiverr.svg?v=5" alt="Fiverr" width="23%"></a>
+<a href="https://www.fiverr.com/hassan_4434"><img src="btn-fiverr.svg?v=5" alt="Fiverr" width="18%"></a>
 &nbsp;
-<a href="https://instagram.com/hassan.secure"><img src="btn-instagram.svg?v=5" alt="Instagram" width="23%"></a>
+<a href="https://instagram.com/hassan.secure"><img src="btn-instagram.svg?v=5" alt="Instagram" width="18%"></a>
 
 </div>
 
