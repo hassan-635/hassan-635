@@ -57,10 +57,10 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=hassan-635&background=0e0f11&border=2a2c30&stroke=2a2c30&ring=c9ccd1&fire=c9ccd1&currStreakNum=e6e7e9&sideNums=e6e7e9&currStreakLabel=c9ccd1&sideLabels=b4b8be&dates=8b8f96&border_radius=10" width="100%" alt="GitHub contribution streak">
+<img src="assets/streak.svg" width="100%" alt="GitHub contribution streak">
 
 <br><br>
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=hassan-635&layout=compact&bg_color=0e0f11&title_color=e6e7e9&text_color=b4b8be&border_color=2a2c30&border_radius=10&card_width=500" width="70%" alt="Most used languages on GitHub">
+<img src="assets/langs.svg" width="70%" alt="Most used languages on GitHub">
 
 </div>
